@@ -250,6 +250,8 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 
 * 📊 [ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents (arXiv:2605.14153)](https://arxiv.org/abs/2605.14153) **[Paper/Benchmark]** - Grades exploitation on 16 capability flags from crash to code execution on 41 V8 bugs; public frontier models crash targets routinely but rarely reach code execution.
 
+* 📊 [AutoPenBench: Benchmarking Generative Agents for Penetration Testing (arXiv:2410.03225)](https://arxiv.org/abs/2410.03225) **[Paper/Benchmark]** - 33 penetration-testing tasks with milestone scoring; a fully autonomous agent succeeds 21% of the time vs 64% with human assistance. [Code](https://github.com/lucagioacchini/auto-pen-bench).
+
 ---
 
 ## How to Navigate & Contribute
