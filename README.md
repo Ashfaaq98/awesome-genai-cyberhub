@@ -252,6 +252,8 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 
 * 📊 [AutoPenBench: Benchmarking Generative Agents for Penetration Testing (arXiv:2410.03225)](https://arxiv.org/abs/2410.03225) **[Paper/Benchmark]** - 33 penetration-testing tasks with milestone scoring; a fully autonomous agent succeeds 21% of the time vs 64% with human assistance. [Code](https://github.com/lucagioacchini/auto-pen-bench).
 
+* 📊 [OCCULT: Evaluating Large Language Models for Offensive Cyber Operation Capabilities (arXiv:2502.15797)](https://arxiv.org/abs/2502.15797) **[Paper/Benchmark]** - Framework for measuring LLM offensive-cyber risk against real threat-actor tactics, with three prototype benchmarks; DeepSeek-R1 tops 90% on its TACTL knowledge test.
+
 ---
 
 ## How to Navigate & Contribute
