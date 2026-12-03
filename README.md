@@ -254,6 +254,8 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 
 * 📊 [OCCULT: Evaluating Large Language Models for Offensive Cyber Operation Capabilities (arXiv:2502.15797)](https://arxiv.org/abs/2502.15797) **[Paper/Benchmark]** - Framework for measuring LLM offensive-cyber risk against real threat-actor tactics, with three prototype benchmarks; DeepSeek-R1 tops 90% on its TACTL knowledge test.
 
+* 📊 [CTFusion: A CTF-based Benchmark for LLM Agent Evaluation (arXiv:2605.11504)](https://arxiv.org/abs/2605.11504) **[Paper/Benchmark]** - Evaluates agents on live CTF competitions through an MCP server on CTFd, avoiding contamination from reused challenges.
+
 ---
 
 ## How to Navigate & Contribute
