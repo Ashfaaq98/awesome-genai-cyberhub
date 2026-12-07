@@ -105,6 +105,8 @@ awesome-genai-cyberhub/
 
 * 🛠️ [AttackGen](https://attackgen.streamlit.app/) **[Tool/Website]** - Interactive helper for generating/structuring attack content and scenarios.
 
+* 🛡️ [AI Agent, MCP & EU AI Act Readiness Scorecard](https://ypipe.com/scorecard/) **[Tool/Website]** - Free, zero-cookie client-side 12-question self-assessment by iunera covering MCP tool permissions, Shadow AI exposure, GDPR data residency, and EU AI Act readiness with concrete mitigation steps.
+
 * 🤖 [CAI (aliasrobotics/cai)](https://github.com/aliasrobotics/cai) **[Tool/GitHub]** - Cybersecurity-focused AI tooling from Alias Robotics (automation/agent experiments).
 
 * 📄 [A Comprehensive Overview of Large Language Models (LLMs) for Cyber Defences: Opportunities and Directions ](https://arxiv.org/html/2405.14487v1) **[Paper/Review]** - Surveys LLM applications in cyber defense, categorizing them into threat intelligence, vulnerability assessment, network security, privacy, training, automation, and ethical guidelines. Also covers LLM concepts from Transformers to GPT.
