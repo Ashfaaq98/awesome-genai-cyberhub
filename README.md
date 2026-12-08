@@ -141,6 +141,7 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 * 🖥️ [External Reconnaissance MCP Server](https://github.com/naebo/mcp-external-recon-server) **[Github]** - A Model Context Protocol (MCP) server for performing active external reconnaissance activities against a domain. 
 
 ---
+- [shipvet](https://github.com/bradley0710/shipvet) — Zero-dependency local-first pre-flight security CLI and 10-tool read-only stdio MCP server checking 7-ecosystem dependency typosquatting, hardcoded secrets, invisible BiDi prompt injections, Terraform/Kubernetes/GitHub Actions IaC flaws, OpenAPI specs, and copyleft licenses offline, with optional online registry lookups for nonexistent hallucinated packages. `[Tool]`
 
 ### 🥈 Models
 
