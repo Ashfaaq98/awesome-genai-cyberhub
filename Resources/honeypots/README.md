@@ -53,6 +53,8 @@ Welcome to the **LLM-Based Honeypots** section of Awesome GenAI CyberHub! This s
 
 * 📄 [HydraPoT: A Configurable Multi-Agent Framework for Cost-Aware LLM-Assisted Honeypots (arXiv:2610.27722)](https://arxiv.org/abs/2610.27722) **[Paper/Framework]** - Addresses the cost-versus-fidelity tradeoff in LLM honeypots by routing each attacker command to traditional emulation, a lightweight LLM, or a powerful cloud LLM according to a configurable complexity policy, while keeping shared state across agents.
 
+* 📄 [A Gingerbread House for LLM Agents: Source-Planned Honeypots That Lure Autonomous Attackers into an Isolated Shadow (arXiv:2611.07611)](https://arxiv.org/abs/2611.07611) **[Paper]** - An LLM plans a honeypot from the app's source and routes confirmed attackers to an isolated shadow copy; on CVE-Bench, real compromises fell from 26/40 to 5/40 (Claude Opus 4.8) and from 20/40 to 0/40 (ARTEX).
+
 
 ### 📚 Videos & Blog Posts
 
