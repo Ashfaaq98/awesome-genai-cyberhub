@@ -138,10 +138,10 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 * 🖥️ [OTX Alien Vault MCP Server](https://smithery.ai/server/@AshfaaqF/mcp-priam-alienvault) **[Smithery]** - A Model Context Protocol (MCP) server for querying the Alien Vault API. 
 * 🖥️ [RSTCloud MCP Server](https://smithery.ai/server/@AshfaaqF/mcp-priam-rstcloud) **[Smithery]** - A Model Context Protocol (MCP) server for querying the RSTCloud API. 
 * 🖥️ [OpenCTI MCP Server](https://github.com/CooperCyberCoffee/opencti_mcp_server) **[Github]** - A Model Context Protocol (MCP) server for orchestrating and querying OpenCTI via LLM agents. 
-* 🖥️ [External Reconnaissance MCP Server](https://github.com/naebo/mcp-external-recon-server) **[Github]** - A Model Context Protocol (MCP) server for performing active external reconnaissance activities against a domain. 
+* 🖥️ [External Reconnaissance MCP Server](https://github.com/naebo/mcp-external-recon-server) **[Github]** - A Model Context Protocol (MCP) server for performing active external reconnaissance activities against a domain.
+* 🖥️ [shipvet MCP Server](https://github.com/bradley0710/shipvet) **[Github]** - A zero-dependency local-first Model Context Protocol (MCP) server (10 read-only tools) and pre-flight security CLI auditing 7-ecosystem dependency typosquatting, leaked secrets, BiDi prompt injections, Terraform/Kubernetes/GitHub Actions IaC flaws, OpenAPI specs, and copyleft licenses offline, with optional online registry lookups for nonexistent packages. 
 
 ---
-- [shipvet](https://github.com/bradley0710/shipvet) — Zero-dependency local-first pre-flight security CLI and 10-tool read-only stdio MCP server checking 7-ecosystem dependency typosquatting, hardcoded secrets, invisible BiDi prompt injections, Terraform/Kubernetes/GitHub Actions IaC flaws, OpenAPI specs, and copyleft licenses offline, with optional online registry lookups for nonexistent hallucinated packages. `[Tool]`
 
 ### 🥈 Models
 
