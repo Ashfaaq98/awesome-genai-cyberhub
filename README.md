@@ -256,6 +256,8 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 
 * 📊 [CTFusion: A CTF-based Benchmark for LLM Agent Evaluation (arXiv:2605.11504)](https://arxiv.org/abs/2605.11504) **[Paper/Benchmark]** - Evaluates agents on live CTF competitions through an MCP server on CTFd, avoiding contamination from reused challenges.
 
+* 📊 [CyberBinGym: Can AI Agents Turn Binary Patches into Real Exploits? (arXiv:2611.10723)](https://arxiv.org/abs/2611.10723) **[Paper/Benchmark]** - 100 tasks from real bugs in 53 projects: agents diff stripped patched and unpatched binaries to recover and exploit the flaw; the best agent finds 88% but exploits only 20%.
+
 ---
 
 ## How to Navigate & Contribute
