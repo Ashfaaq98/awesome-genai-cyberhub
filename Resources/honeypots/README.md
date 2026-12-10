@@ -55,6 +55,8 @@ Welcome to the **LLM-Based Honeypots** section of Awesome GenAI CyberHub! This s
 
 * 📄 [A Gingerbread House for LLM Agents: Source-Planned Honeypots That Lure Autonomous Attackers into an Isolated Shadow (arXiv:2611.07611)](https://arxiv.org/abs/2611.07611) **[Paper]** - An LLM plans a honeypot from the app's source and routes confirmed attackers to an isolated shadow copy; on CVE-Bench, real compromises fell from 26/40 to 5/40 (Claude Opus 4.8) and from 20/40 to 0/40 (ARTEX).
 
+* 📄 [Adaptive LLM-Driven Honeypots vs. LLM-Driven Attackers: Does Narrative Coherence Improve Deception? (arXiv:2611.22589)](https://arxiv.org/abs/2611.22589) **[Paper]** - An LLM defender plants mutually consistent fake files, processes and logs mapped to the attacker's ATT&CK techniques; across 1,150 sessions, advanced AI attackers' median session grew from 40 to 165 commands.
+
 
 ### 📚 Videos & Blog Posts
 
