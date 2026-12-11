@@ -57,6 +57,8 @@ Welcome to the **LLM-Based Honeypots** section of Awesome GenAI CyberHub! This s
 
 * 📄 [Adaptive LLM-Driven Honeypots vs. LLM-Driven Attackers: Does Narrative Coherence Improve Deception? (arXiv:2611.22589)](https://arxiv.org/abs/2611.22589) **[Paper]** - An LLM defender plants mutually consistent fake files, processes and logs mapped to the attacker's ATT&CK techniques; across 1,150 sessions, advanced AI attackers' median session grew from 40 to 165 commands.
 
+* 📄 [WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception (arXiv:2610.38524)](https://arxiv.org/abs/2610.38524) **[Paper]** - Hidden traps in real pages lead AI web scanners into LLM-generated decoy worlds without breaking genuine functionality; 93% of the pages scanners request are decoys.
+
 
 ### 📚 Videos & Blog Posts
 
