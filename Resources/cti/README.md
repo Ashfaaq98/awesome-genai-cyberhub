@@ -35,6 +35,8 @@ Welcome to the **Cyber Threat Intelligence (CTI)** section of Awesome GenAI Cybe
 
 * 📄 [LODESTONE: Linking System Events to Threat Intelligence for Evidence-Grounded Cyber Attack Investigation (arXiv:2611.29932)](https://arxiv.org/abs/2611.29932) **[Paper/Framework]** - A fine-tuned 4B LLM aligns provenance-graph events with CTI attack steps to write evidence-grounded attack reports; 91% attack identification vs 32% from provenance alone.
 
+* 📄 [ARBITRA: Robust Document-Level ATT&CK Extraction via Multi-Expert Argumentation (arXiv:2610.39433)](https://arxiv.org/abs/2610.39433) **[Paper/Framework]** - Role-specialised LLM experts propose ATT&CK techniques from whole CTI reports and an argumentation framework checks each against the text; loses about half as much precision as frontier models on poisoned or conflicting reports.
+
 
 ### 📚 Articles & Blog Posts
 
