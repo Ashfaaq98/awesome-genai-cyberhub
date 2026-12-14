@@ -33,6 +33,8 @@ Welcome to the **AI SOC** section of Awesome GenAI CyberHub! This space is dedic
 
 * 📄 [PocketAgents: A Manifest-Driven Library of Autonomous Defense Agents (arXiv:2605.21694)](https://arxiv.org/abs/2605.21694) **[Paper/Framework]** - Addresses the question most defensive-LLM work skips: which model outputs may change system state. Each agent ships as a manifest, prompt, and runtime context, and the shared runtime accepts only typed reports whose action the manifest permits.
 
+* 📄 [LanG 2.0: Energy-Efficient Agentic AI for Semi-Automated Security Operations at Scale (arXiv:2610.41072)](https://arxiv.org/abs/2610.41072) **[Paper/Framework]** - Agentic SOC on small local models that detects threats, correlates campaigns and writes rules with human approval; beats Claude Opus 5.5 on unseen-network detection (73% vs 58% F1) using at least 650× less energy.
+
 
 ### 📚 Articles & Blog Posts
 
