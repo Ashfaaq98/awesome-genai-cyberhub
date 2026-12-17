@@ -37,6 +37,8 @@ Welcome to the **Cyber Threat Intelligence (CTI)** section of Awesome GenAI Cybe
 
 * 📄 [ARBITRA: Robust Document-Level ATT&CK Extraction via Multi-Expert Argumentation (arXiv:2610.39433)](https://arxiv.org/abs/2610.39433) **[Paper/Framework]** - Role-specialised LLM experts propose ATT&CK techniques from whole CTI reports and an argumentation framework checks each against the text; loses about half as much precision as frontier models on poisoned or conflicting reports.
 
+* 📄 [MEvince: Knowledge-Constrained LLM Reasoning for Technique Identification from Malware Reports (arXiv:2611.07486)](https://arxiv.org/abs/2611.07486) **[Paper/Framework]** - Maps malware reports to ATT&CK techniques only where the text gives enough evidence, by tying LLM-extracted behaviours to technique definitions; 17% higher exact-ID F1 than the best of 11 baselines on 610 reports.
+
 
 ### 📚 Articles & Blog Posts
 
