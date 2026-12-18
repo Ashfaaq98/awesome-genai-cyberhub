@@ -46,6 +46,8 @@ Welcome to the **Offensive Security** section of Awesome GenAI CyberHub! This sp
 
 * 📄 [Ulysses: A Security Harness For Synthesizing Verifiable Web Exploits (arXiv:2610.31831)](https://arxiv.org/abs/2610.31831) **[Paper/Framework]** - Tackles the fact that an LLM cannot reliably verify its own generated exploit. Ulysses is a multi-agent harness that converts candidate vulnerability findings into verified Proofs of Exploitability for web applications, iterating over exploit hypotheses until success is established through independently observed execution effects.
 
+* 📄 [AI Versus Hackers in Sustained Offensive Cyber Engagements (arXiv:2612.08464)](https://arxiv.org/abs/2612.08464) **[Paper]** - Pits three LLM agents against 1,266 human hackers on a 20-objective cyber range; GPT-5.6 Sol matches high performers faster and cheaper, yet all models showed poor operational security.
+
 ### 📚 Articles & Blog Posts
 
 * [AI as tradecraft: how threat actors operationalize AI (Microsoft Security Blog)](https://www.microsoft.com/en-us/security/blog/2026/03/06/ai-as-tradecraft-how-threat-actors-operationalize-ai/) **[Blog]** - Analysis of how attackers integrate AI into reconnaissance, exploitation, and post-compromise TTPs.
