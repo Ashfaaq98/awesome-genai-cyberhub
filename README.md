@@ -260,6 +260,8 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 
 * 📊 [CrossPloit: A Benchmark for Cross-Version PoC Migration in Python Web Applications (arXiv:2611.16588)](https://arxiv.org/abs/2611.16588) **[Paper/Benchmark]** - Agents port a known exploit to older releases to prove they're vulnerable too; uncovered 149 vulnerable versions missing from four vulnerability databases, with the best agent solving 58% of 127 tasks.
 
+* 📊 [PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window? (arXiv:2612.13924)](https://arxiv.org/abs/2612.13924) **[Paper/Benchmark]** - Agents scan 200 recent commits across five repos for silent high-severity security fixes before any advisory exists; the best agent misses 59% of the 89 fixes.
+
 ---
 
 ## How to Navigate & Contribute
