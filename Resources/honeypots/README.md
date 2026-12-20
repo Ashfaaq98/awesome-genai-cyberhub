@@ -59,6 +59,8 @@ Welcome to the **LLM-Based Honeypots** section of Awesome GenAI CyberHub! This s
 
 * 📄 [WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception (arXiv:2610.38524)](https://arxiv.org/abs/2610.38524) **[Paper]** - Hidden traps in real pages lead AI web scanners into LLM-generated decoy worlds without breaking genuine functionality; 93% of the pages scanners request are decoys.
 
+* 📄 [Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense (arXiv:2611.34770)](https://arxiv.org/abs/2611.34770) **[Paper]** - Argues deception should be judged by the attacker effort it burns per defender resource spent; each adversary re-enters its own persistent fake world, built on Cowrie with a local LLM as a constrained renderer.
+
 
 ### 📚 Videos & Blog Posts
 
