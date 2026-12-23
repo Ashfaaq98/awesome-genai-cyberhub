@@ -35,6 +35,8 @@ Welcome to the **AI SOC** section of Awesome GenAI CyberHub! This space is dedic
 
 * 📄 [LanG 2.0: Energy-Efficient Agentic AI for Semi-Automated Security Operations at Scale (arXiv:2610.41072)](https://arxiv.org/abs/2610.41072) **[Paper/Framework]** - Agentic SOC on small local models that detects threats, correlates campaigns and writes rules with human approval; beats Claude Opus 5.5 on unseen-network detection (73% vs 58% F1) using at least 650× less energy.
 
+* 📄 [Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes (arXiv:2612.08243)](https://arxiv.org/abs/2612.08243) **[Paper/Benchmark]** - Alert-Bench: agents start from one detector alert, query telemetry through fixed tools and decide to dismiss or escalate; across 24,960 investigations no setup wins everywhere, and revising a decision usually overturns a correct one.
+
 
 ### 📚 Articles & Blog Posts
 
