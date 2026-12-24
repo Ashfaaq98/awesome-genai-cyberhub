@@ -86,6 +86,8 @@ Welcome to the **AI SOC** section of Awesome GenAI CyberHub! This space is dedic
 
 * 🛠️ [Vigil (Vigil-SOC)](https://github.com/Vigil-SOC/vigil) **[Tool/GitHub]** - Open-source AI SOC platform with 13 specialized agents (triage, investigate, respond, report) built on the Claude Agent SDK and MCP. Apache 2.0 licensed, fully inspectable agent reasoning. Website: [vigilsoc.org](https://vigilsoc.org).
 
+* 🛠️ [agenticSOC](https://github.com/nbajpai-code/agenticSOC) **[Tool/GitHub]** - Open-source (MIT) multi-agent SOC reference architecture (Triage → Investigation → Response) built with LangGraph & LangChain, featuring Human-in-the-Loop containment gates, MITRE ATT&CK mapping, optional VirusTotal/AbuseIPDB connectors, and a 16-alert triage evaluation benchmark suite.
+
 
 * 🧑‍🏫 [Mark Orlando - Cobots Not Robots - AI in Security Operations](../../assets/docs/Mark%20Orlando%20-%20Cobots%20Not%20Robots%20-%20AI%20in%20Security%20Operations.pdf) **[Slides]**
 
