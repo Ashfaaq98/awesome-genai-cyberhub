@@ -139,6 +139,7 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 * 🖥️ [RSTCloud MCP Server](https://smithery.ai/server/@AshfaaqF/mcp-priam-rstcloud) **[Smithery]** - A Model Context Protocol (MCP) server for querying the RSTCloud API. 
 * 🖥️ [OpenCTI MCP Server](https://github.com/CooperCyberCoffee/opencti_mcp_server) **[Github]** - A Model Context Protocol (MCP) server for orchestrating and querying OpenCTI via LLM agents. 
 * 🖥️ [External Reconnaissance MCP Server](https://github.com/naebo/mcp-external-recon-server) **[Github]** - A Model Context Protocol (MCP) server for performing active external reconnaissance activities against a domain. 
+* 🖥️ [NetAPI MCP Server](https://github.com/coderockers/netapi-mcp) **[GitHub]** - A hosted, read-only Model Context Protocol (MCP) server for alert triage: checks whether a domain or IP address is on a live malware, phishing or attacker list, and searches newly registered domains for a brand name or keyword. 
 
 ---
 
