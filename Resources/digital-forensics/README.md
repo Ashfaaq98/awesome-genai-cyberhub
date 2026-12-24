@@ -31,6 +31,8 @@ Welcome to the **Digital Forensics** section of Awesome GenAI CyberHub! This spa
 
 * 📄 [PROVSEEK: LLM-driven Provenance Forensics for Threat Investigation and Detection (arXiv:2508.21323)](https://arxiv.org/abs/2508.21323) **[Paper/Framework]** - An agentic framework for provenance-driven forensic analysis, using specialized toolchains to generate context-aware queries against provenance graphs and ground threat-intelligence extraction in retrieved evidence.
 
+* 📄 [Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics (arXiv:2612.04853)](https://arxiv.org/abs/2612.04853) **[Paper]** - LLMs recover every forensic artifact yet still overstate conclusions, such as turning a planned action into a completed one; proposes claim-level grading and finds 26 unsupported claims and 21 drift events across 120 outputs.
+
 
 ### 📚 Articles & Blog Posts
 
