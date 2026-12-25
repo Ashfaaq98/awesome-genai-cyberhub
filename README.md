@@ -139,6 +139,7 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 * 🖥️ [RSTCloud MCP Server](https://smithery.ai/server/@AshfaaqF/mcp-priam-rstcloud) **[Smithery]** - A Model Context Protocol (MCP) server for querying the RSTCloud API. 
 * 🖥️ [OpenCTI MCP Server](https://github.com/CooperCyberCoffee/opencti_mcp_server) **[Github]** - A Model Context Protocol (MCP) server for orchestrating and querying OpenCTI via LLM agents. 
 * 🖥️ [External Reconnaissance MCP Server](https://github.com/naebo/mcp-external-recon-server) **[Github]** - A Model Context Protocol (MCP) server for performing active external reconnaissance activities against a domain. 
+* 🖥️ [NyxSynth MCP](https://github.com/NyxSynth/nyxsynth-mcp) **[Github]** - Zero-dependency Python 3.12 stdio MCP server enforcing AI agent spend caps, recipient allowlists, SQLite WAL crash-safe HTTP 402 reservations, and kill switches.
 
 ---
 
