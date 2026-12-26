@@ -144,6 +144,8 @@ Welcome to the **Offensive Security** section of Awesome GenAI CyberHub! This sp
 
 * 🤖 [Darkmoon (ASCIT31)](https://github.com/ASCIT31/Dark-Moon) **[Tool/GitHub]** - Open-source (GPL-3.0) autonomous AI pentest platform and MCP host with per-technology offensive sub-agents (GraphQL, Spring, .NET, Node, PHP, Ruby, WordPress), Active Directory and Kubernetes coverage, 80+ orchestrated tools, a local 14B LLM, a Privacy Gateway, and an evidence trail per finding.
 
+* 🤖 [Barrion](https://barrion.io/ai-pentesting) **[Tool/Website]** - Commercial agentic pentesting for web apps and APIs, run on demand or on a schedule.
+
 
 ---
 
