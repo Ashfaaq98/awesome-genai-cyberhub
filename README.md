@@ -266,6 +266,8 @@ This section covers resources related to Model Context Protocol (MCP) servers fo
 
 * 📊 [Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries (arXiv:2611.33486)](https://arxiv.org/abs/2611.33486) **[Paper/Benchmark]** - DeepBinary: agents hunt bugs in 12 closed-source Windows kernel binaries with a disassembler and kernel debugger, with every crash PoC replayed on fresh VMs; models found 200+ vulnerabilities (146 previously unknown) worth an estimated $661K in bounties.
 
+* 📊 [CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery (arXiv:2612.18102)](https://arxiv.org/abs/2612.18102) **[Paper/Benchmark]** - 178 audit tasks with 501 synthesized, realism-checked vulnerabilities across 90 open-source projects, avoiding CVE contamination; the best of 9 frontier models reaches only 61.7% verified recall.
+
 ---
 
 ## How to Navigate & Contribute
