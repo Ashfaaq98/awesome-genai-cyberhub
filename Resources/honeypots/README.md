@@ -61,6 +61,8 @@ Welcome to the **LLM-Based Honeypots** section of Awesome GenAI CyberHub! This s
 
 * 📄 [Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense (arXiv:2611.34770)](https://arxiv.org/abs/2611.34770) **[Paper]** - Argues deception should be judged by the attacker effort it burns per defender resource spent; each adversary re-enters its own persistent fake world, built on Cowrie with a local LLM as a constrained renderer.
 
+* 📄 [ReconPotBench: Evaluating LLM Honeypots in Multi-Round Linux Reconnaissance (arXiv:2611.20528)](https://arxiv.org/abs/2611.20528) **[Paper/Benchmark]** - 1,032 three-round recon sessions with reference outputs from a real Linux system; LLM honeypots beat Cowrie on authenticity and attacker value but lose coherence as later commands depend on earlier ones.
+
 
 ### 📚 Videos & Blog Posts
 
