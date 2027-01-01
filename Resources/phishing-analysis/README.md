@@ -32,6 +32,8 @@ Welcome to the **Phishing Analysis** section of Awesome GenAI CyberHub! This spa
 
 * 📄 [Game of Phones: Harnessing Game Theory and LLMs in 'Bot Wars' to Counteract Phone Scams (arXiv:2610.26781)](https://arxiv.org/abs/2610.26781) **[Paper]** - LLM scam-baiters learn counter-strategies in-context to waste phone scammers' time, benchmarked against Nash equilibrium; releases 300 labelled dialogues.
 
+* 📄 [SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological Techniques (arXiv:2612.26774)](https://arxiv.org/abs/2612.26774) **[Paper/Framework]** - Tags each message with the manipulation techniques it uses, such as urgency or authority, plus evidence spans; small models trained on these traces gain 19.9 F1 points on unseen scam types, run on a phone, and the explanations also improved human detection in a 196-person study.
+
 
 ### 📚 Articles & Blog Posts
 
